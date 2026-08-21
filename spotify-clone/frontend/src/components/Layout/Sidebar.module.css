@@ -1,0 +1,144 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: var(--spacing-s);
+    width: 100%;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-s);
+    height: 100%;
+}
+
+.navBlock,
+.libraryBlock {
+    background-color: var(--background-base);
+    /* Fallback */
+    background-color: #121212;
+    border-radius: var(--border-radius-m);
+    padding: var(--spacing-m) var(--spacing-m);
+    display: flex;
+    flex-direction: column;
+}
+
+.navBlock {
+    gap: var(--spacing-m);
+    /* Space between Home/Search */
+}
+
+.libraryBlock {
+    flex: 1;
+    overflow: hidden;
+    padding: var(--spacing-s) var(--spacing-m);
+}
+
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-m);
+    color: var(--text-subdued);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+    text-decoration: none;
+}
+
+.navLink:hover,
+.navLink.active {
+    color: var(--text-base);
+}
+
+.libraryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-m);
+    padding: var(--spacing-s) 0;
+}
+
+.libraryBtn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-s);
+    color: var(--text-subdued);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.libraryBtn:hover {
+    color: var(--text-base);
+}
+
+.libraryActions {
+    display: flex;
+    gap: var(--spacing-s);
+}
+
+.iconBtn {
+    color: var(--text-subdued);
+    border-radius: 50%;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.iconBtn:hover {
+    background-color: var(--background-elevated-highlight);
+    color: var(--text-base);
+}
+
+.playlists {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-m);
+    flex: 1;
+    overflow-y: auto;
+    border-radius: var(--border-radius-m);
+    /* Scrollbar styles would go here if not global */
+}
+
+.playlistCard {
+    background-color: var(--background-elevated-base);
+    padding: var(--spacing-m);
+    border-radius: var(--border-radius-m);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-m);
+}
+
+.playlistText {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.playlistTitle {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.playlistSubtitle {
+    font-size: 0.875rem;
+    color: var(--text-base);
+}
+
+.createBtn {
+    background-color: var(--essential-base);
+    color: var(--background-base);
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: var(--border-radius-full);
+    font-size: 0.875rem;
+    transition: transform 0.1s;
+}
+
+.createBtn:hover {
+    transform: scale(1.04);
+}

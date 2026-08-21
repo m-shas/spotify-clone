@@ -1,0 +1,157 @@
+.player {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 var(--spacing-m);
+    background-color: #181818;
+    border-top: 1px solid #282828;
+}
+
+.trackInfo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-m);
+    width: 30%;
+    min-width: 180px;
+}
+
+.cover {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--border-radius-s);
+    object-fit: cover;
+}
+
+.trackText {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trackTitle {
+    color: var(--text-base);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.trackArtist {
+    color: var(--text-subdued);
+    font-size: 0.75rem;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    width: 40%;
+    max-width: 722px;
+}
+
+.playbackButtons {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-m);
+}
+
+.controlBtn {
+    color: var(--text-subdued);
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.controlBtn:hover {
+    color: var(--text-base);
+}
+
+.playBtn {
+    color: var(--text-base);
+    transition: transform 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.playBtn:hover {
+    transform: scale(1.05);
+}
+
+.playbackBar {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-s);
+    width: 100%;
+}
+
+.timeStr {
+    color: var(--text-subdued);
+    font-size: 0.6875rem;
+    min-width: 40px;
+    text-align: center;
+}
+
+.progressBar {
+    height: 4px;
+    width: 100%;
+    background-color: #4f4f4f;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.progress {
+    height: 100%;
+    background-color: var(--text-base);
+    border-radius: 2px;
+    transition: background-color 0.2s;
+}
+
+.progressBar:hover .progress {
+    background-color: var(--essential-positive);
+}
+
+.extraControls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 30%;
+    min-width: 180px;
+    gap: var(--spacing-m);
+}
+
+.volumeControl {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-s);
+    width: 120px;
+    color: var(--text-subdued);
+}
+
+.volumeSlider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background: #4f4f4f;
+    outline: none;
+}
+
+.volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    visibility: hidden;
+}
+
+.volumeControl:hover .volumeSlider::-webkit-slider-thumb {
+    visibility: visible;
+}

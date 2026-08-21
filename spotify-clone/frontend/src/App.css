@@ -1,0 +1,9 @@
+/* App.css */
+/* Styles specific to App component, mostly empty as we use layout components */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--background-base);
+  color: var(--text-base);
+}
